@@ -1,6 +1,8 @@
-import { world, system } from "@minecraft/server";
+import { world } from "@minecraft/server";
 
-system.run(() => {
-    world.sendMessage("§c§lMARVEL: DOOMSDAY");
-    world.sendMessage("§aSistema iniciado com sucesso!");
+world.afterEvents.playerSpawn.subscribe(({ player, initialSpawn }) => {
+    if (!initialSpawn) return;
+
+    player.sendMessage("§c§lMARVEL: DOOMSDAY");
+    player.sendMessage("§aSistema iniciado com sucesso!");
 });
