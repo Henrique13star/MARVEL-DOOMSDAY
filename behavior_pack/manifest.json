@@ -1,0 +1,30 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "MARVEL: DOOMSDAY",
+		"description": "Uma campanha épica no universo Marvel.",
+		"uuid": "a7c3e921-6f42-4d85-9b10-2c8e5f71a634",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 21, 0]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "b8d4f032-7a53-4e96-8c21-3d9f6a82b745",
+			"version": [1, 0, 0]
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "c9e5a143-8b64-4f07-9d32-4e0a7b93c856",
+			"version": [1, 0, 0],
+			"entry": "scripts/main.js"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.0.0"
+		}
+	]
+}
